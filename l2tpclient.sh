@@ -1,5 +1,5 @@
 apt-get -y update && apt-get -y upgrade
-apt-get -y install strongswan xl2tpd libstrongswan-standard-plugins libstrongswan-extra-plugins 
+apt-get -y install strongswan xl2tpd libstrongswan-standard-plugins libstrongswan-extra-plugins strongswan-starter
 service strongswan-starter stop
 service xl2tpd stop
 ipsec stop
